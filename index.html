@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniformes SENA | Tienda Oficial</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Barra superior negra -->
+    <div class="top-bar-black">
+        <span class="arrow"><</span>
+        <div>
+            <strong>Convocatoria 2026:</strong> KITS de uniformes SENA con hasta 25% OFF <a href="#catalogo">Aplican TyC. Ver más</a>
+        </div>
+        <span class="arrow">></span>
+    </div>
+
+    <!-- Barra de navegación -->
+    <header class="navbar">
+        <div class="nav-left">
+            <a href="index.html" class="logo-sena">UNIFORMES SENA</a>
+            <ul class="nav-links">
+                <!-- Al hacer clic filtran automáticamente -->
+                <li><a href="#catalogo" onclick="filtrarUniformes('diario')">Diario</a></li>
+                <li><a href="#catalogo" onclick="filtrarUniformes('ed-fisica')">Educación Física</a></li>
+                <li><a href="#catalogo" onclick="filtrarUniformes('todos')">Taller y Laboratorio</a></li>
+                <li><a href="#catalogo" onclick="filtrarUniformes('todos')" class="highlight">Kits Aprendiz</a></li>
+            </ul>
+        </div>
+        <div class="nav-icons">
+            <!-- Buscar -->
+            <a href="#catalogo" title="Buscar uniforme">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </a>
+            <!-- Perfil / Iniciar Sesión -->
+            <a href="login.html" title="Iniciar Sesión">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </a>
+            <!-- Bolsa de compras -->
+            <a href="#catalogo" title="Mi pedido">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- Barra azul informativa -->
+    <div class="promo-bar-blue">
+        Envío gratis a todos los centros de formación SENA
+    </div>
+
+    <!-- Banner Principal -->
+    <section class="hero-banner">
+        <p class="hero-subtitle">Dotación Institucional SENA</p>
+        <h1 class="hero-title">UNIFORMES SENA<br>SHOP</h1>
+        <p class="hero-sitewide">Diario • Sudadera • Batas • Overoles</p>
+        <a href="#catalogo" onclick="filtrarUniformes('todos')" class="btn-shop">Encargar ahora</a>
+        <a href="#catalogo" class="hero-tyc">Ver tabla de tallas y T&C</a>
+    </section>
+
+    <!-- SECCIÓN CATÁLOGO DE UNIFORMES -->
+    <section id="catalogo" class="catalogo-section">
+        <div class="catalogo-header">
+            <h2 id="titulo-categoria">Todos los Uniformes SENA</h2>
+            <div class="filtros-botones">
+                <button class="btn-filtro activo" id="btn-todos" onclick="filtrarUniformes('todos')">Todos</button>
+                <button class="btn-filtro" id="btn-diario" onclick="filtrarUniformes('diario')">Diario</button>
+                <button class="btn-filtro" id="btn-ed-fisica" onclick="filtrarUniformes('ed-fisica')">Educación Física</button>
+            </div>
+        </div>
+
+        <div class="productos-grid">
+            <!-- UNIFORME DE DIARIO 1 -->
+            <div class="producto-card" data-categoria="diario">
+                <img src="camiseta polo.jpg.jpg">
+                <div class="producto-info">
+                    <span class="producto-categoria">Uniforme de Diario</span>
+                    <h3 class="producto-titulo">Camiseta Polo Institucional</h3>
+                    <p class="producto-desc">Tela lacoste blanca con escudo SENA bordado en verde institucional y cuello tejido.</p>
+                    <div class="producto-footer">
+                        <span class="producto-precio">$35.000 COP</span>
+                        <button class="btn-agregar" onclick="alert('Camiseta Polo agregada a tu pedido')">Encargar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UNIFORME DE DIARIO 2 -->
+            <div class="producto-card" data-categoria="diario">
+                <img src="delantal.jpg.jpg" alt="delantal" class="producto-img">
+                <div class="producto-info">
+                    <span class="producto-categoria">Uniforme de Diario mujer</span>
+                    <h3 class="producto-titulo">delantar Drill Azul Oscuro</h3>
+                    <p class="producto-desc">Corte recto en dril resistente de alta durabilidad, ideal para jornada académica diaria.</p>
+                    <div class="producto-footer">
+                        <span class="producto-precio">$195.000 COP</span>
+                        <button class="btn-agregar" onclick="alert('delantal Drill agregado a tu pedido')">Encargar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UNIFORME DE DIARIO 3 -->
+            <div class="producto-card" data-categoria="diario">
+                <img src="uniforme hombre.jpg.jpg">
+                <div class="producto-info">
+                    <span class="producto-categoria">Uniforme de Diario hombre</span>
+                    <h3 class="producto-titulo">uniforme completo de hombre</h3>
+                    <p class="producto-desc">Combo oficial completo para etapa lectiva. Disponible en tallas XS a XXL.</p>
+                    <div class="producto-footer">
+                        <span class="producto-precio">$195.000 COP</span>
+                        <button class="btn-agregar" onclick="alert('uniforme completo de hombre agregado a tu pedido')">Encargar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CHAQUETAS 1 -->
+            <div class="producto-card" data-categoria="ed-fisica">
+                <img src="chaqueta1.jpg.jpg">
+                <div class="producto-info">
+                    <span class="producto-categoria">chaqueta </span>
+                    <h3 class="producto-titulo">chaqueta Institucional SENA</h3>
+                    <p class="producto-desc">Chaqueta antifluido con franjas verdes y logo bordado.</p>
+                    <div class="producto-footer">
+                        <span class="producto-precio">$110.000 COP</span>
+                        <button class="btn-agregar" onclick="alert('chaqueta Institucional SENA agregada a tu pedido')">Encargar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UNIFORME DE EDUCACIÓN FÍSICA 2 -->
+            <div class="producto-card" data-categoria="ed-fisica">
+                <img src="chaqueta2.jpg.jpg">
+                <div class="producto-info">
+                    <span class="producto-categoria">chaqueta </span>
+                    <h3 class="producto-titulo">Chaqueta azul oscuro</h3>
+                    <p class="producto-desc">Chaqueta azul oscuro con capota.</p>
+                    <div class="producto-footer">
+                        <span class="producto-precio">$115.000 COP</span>
+                        <button class="btn-agregar" onclick="alert('Chaqueta azul oscuro agregada a tu pedido')">Encargar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UNIFORME DE EDUCACIÓN FÍSICA 3 -->
+            <div class="producto-card" data-categoria="ed-fisica">
+                <img src="chaqueta3.jpg.jpg" class="producto-img">
+                <div class="producto-info">
+                    <span class="producto-categoria">chaqueta </span>
+                    <h3 class="producto-titulo">Kit Completo (2 Piezas)</h3>
+                    <p class="producto-desc">Incluye chaqueta deportiva, camiseta blanca polo oficial SENA.</p>
+                    <div class="producto-footer">
+                        <span class="producto-precio">$145.000 COP</span>
+                        <button class="btn-agregar" onclick="alert('Kit completo agregado a tu pedido')">Encargar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCRIPT PARA FILTRAR DIARIO Y EDUCACIÓN FÍSICA -->
+    <script>
+        function filtrarUniformes(categoria) {
+            const tarjetas = document.querySelectorAll('.producto-card');
+            const botones = document.querySelectorAll('.btn-filtro');
+            const titulo = document.getElementById('titulo-categoria');
+
+            // Actualizar estado activo de los botones
+            botones.forEach(btn => btn.classList.remove('activo'));
+            document.getElementById('btn-' + categoria).classList.add('activo');
+
+            // Cambiar título según la categoría
+            if (categoria === 'diario') {
+                titulo.textContent = 'Uniformes de Diario SENA';
+            } else if (categoria === 'ed-fisica') {
+                titulo.textContent = 'Uniformes de Educación Física SENA';
+            } else {
+                titulo.textContent = 'Todos los Uniformes SENA';
+            }
+
+            // Mostrar u ocultar tarjetas
+            tarjetas.forEach(tarjeta => {
+                if (categoria === 'todos' || tarjeta.getAttribute('data-categoria') === categoria) {
+                    tarjeta.classList.remove('oculto');
+                } else {
+                    tarjeta.classList.add('oculto');
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Aprendiz | Uniformes SENA</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="top-bar-black">
+        <span class="arrow"><</span>
+        <div><strong>Convocatoria 2026:</strong> KITS de uniformes SENA con hasta 25% OFF <a href="#">Aplican TyC. Ver más</a></div>
+        <span class="arrow">></span>
+    </div>
+
+    <header class="navbar">
+        <div class="nav-left">
+            <a href="index.html" class="logo-sena">UNIFORMES SENA</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#catalogo">Diario</a></li>
+                <li><a href="index.html#catalogo">Educación Física</a></li>
+                <li><a href="index.html#catalogo" class="highlight">Kits Aprendiz</a></li>
+            </ul>
+        </div>
+        <div class="nav-icons">
+            <a href="login.html" title="Iniciar Sesión">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <div class="promo-bar-blue">Envío gratis a todos los centros de formación SENA</div>
+
+    <main class="auth-wrapper">
+        <div class="auth-card">
+            <h2>Registrarme</h2>
+            <p class="desc">Crea tu cuenta de aprendiz para solicitar tu dotación oficial según tu área de formación.</p>
+            
+            <form action="login.html">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" placeholder="Nombres y apellidos" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="documento">Número de documento</label>
+                    <input type="text" id="documento" placeholder="CC o TI" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="area">Área de formación</label>
+                    <select id="area" required>
+                        <option value="">Selecciona tu programa...</option>
+                        <option value="tecnologia">Tecnología y Software (Camiseta Polo)</option>
+                        <option value="salud">Salud y Enfermería (Antifluido)</option>
+                        <option value="industria">Industria y Mecánica (Overol / Botas)</option>
+                        <option value="gastronomia">Gastronomía y Cocina (Filipina)</option>
+                        <option value="administracion">Gestión Administrativa</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="email-reg">Correo electrónico</label>
+                    <input type="email" id="email-reg" placeholder="aprendiz@soy.sena.edu.co" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="pass-reg">Contraseña</label>
+                    <input type="password" id="pass-reg" placeholder="Mínimo 8 caracteres" required>
+                </div>
+
+                <button type="submit" class="btn-submit">Crear Cuenta</button>
+            </form>
+
+            <div class="auth-links">
+                <span>¿Ya tienes cuenta? <a href="login.html"><strong>Inicia sesión</strong></a></span>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
